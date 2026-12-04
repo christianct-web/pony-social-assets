@@ -6,6 +6,10 @@ Public images for Pony (pony trinidad) social posts. Publishing-ready media and 
 
 [Open the campaign](campaigns/2026-12-refresh/) for the five-looks Reel, cover, four Story cards, First 25 caption, and follow-up drafts.
 
+## Consultation-first quote pilot
+
+[Open the campaign](campaigns/consultation-first-quote/) for the plan, seven upload-ready carousel slides, alt text, and caption.
+
 ## Campaign v2 (26 Nov - 20 Dec 2026), 1080×1350
 
 | Folder | Date | Post | Slides |
