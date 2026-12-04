@@ -6,6 +6,10 @@ Public images for Pony (pony trinidad) social posts. Publishing-ready media and 
 
 [Open the campaign](campaigns/2026-12-refresh/) for the five-looks Reel, cover, four Story cards, First 25 caption, and follow-up drafts.
 
+## Instagram grid redesign
+
+[Compare three proposed grids](campaigns/instagram-grid/) for Pony’s Instagram.
+
 ## Consultation-first quote pilot
 
 [Open the campaign](campaigns/consultation-first-quote/) for the plan, seven upload-ready carousel slides, alt text, and caption.
