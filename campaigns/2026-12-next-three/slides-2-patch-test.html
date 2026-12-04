@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>First tint? Book the patch test · Pony</title>
+<style>
+@font-face { font-family: Zen; src: url(../consultation-first-quote/assets/zen-kaku-gothic-new-900.woff2); font-weight: 900; }
+@font-face { font-family: Bricolage; src: url(../consultation-first-quote/assets/bricolage-grotesque-800.woff2); font-weight: 800; }
+@font-face { font-family: Golos; src: url(../consultation-first-quote/assets/golos-text-400.woff2); font-weight: 400; }
+:root { --stone: #e9ecf0; --ink: #142950; --muted: #4a5672; --yellow: #feb016; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 400 44px/1.32 Golos, sans-serif; color: var(--ink); }
+@page { size: 1080px 1350px; margin: 0; }
+.slide {
+  width: 1080px;
+  height: 1350px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 120px 120px 200px;
+  background: var(--stone);
+  break-after: page;
+  print-color-adjust: exact;
+}
+.slide:last-child { break-after: auto; }
+.dark {
+  color: var(--stone);
+  background: repeating-linear-gradient(90deg, #e9ecf018 0 1px, #e9ecf007 1px, transparent 11px, #1429503d 25px),
+              linear-gradient(180deg, #2e4c82, #1d3666 42%, var(--ink));
+}
+.brand { display: flex; align-items: end; gap: 14px; }
+.brand img:first-child { height: 59px; filter: brightness(0) saturate(100%) invert(70%) sepia(98%) saturate(1042%) hue-rotate(348deg) brightness(102%) contrast(99%); }
+.brand img:last-child { height: 43px; }
+main { flex: 1; display: flex; flex-direction: column; justify-content: center; }
+h1, h2, p, ul { margin: 0; }
+h1 { font: 900 148px/.94 Zen, sans-serif; letter-spacing: -.063em; }
+h2 { font: 800 104px/.99 Bricolage, sans-serif; letter-spacing: -.052em; }
+p { margin-top: 36px; }
+.accent { width: 105px; height: 8px; background: var(--yellow); margin-bottom: 36px; }
+.notes { border-top: 2px solid #14295042; margin-top: 54px; padding-top: 26px; }
+.notes p { margin: 0; }
+.checklist { list-style: none; padding: 0; margin-top: 46px; font-size: 41px; }
+.checklist li { border-top: 2px solid #14295042; padding: 20px 0 20px 42px; position: relative; }
+.checklist li::before { content: ""; width: 17px; height: 6px; background: var(--yellow); position: absolute; left: 0; top: 43px; }
+.keyword { color: var(--yellow); }
+footer {
+  position: absolute;
+  inset: auto 120px 78px;
+  display: flex;
+  justify-content: space-between;
+  border-top: 2px solid #14295042;
+  padding-top: 20px;
+  font-size: 32px;
+  color: var(--muted);
+}
+.dark footer { border-color: #e9ecf065; color: var(--stone); }
+</style>
+</head>
+
+<body>
+<section class="slide">
+  <div class="brand"><img src="../consultation-first-quote/assets/mark.svg" alt=""><img src="../consultation-first-quote/assets/word-ink.svg" alt="Pony"></div>
+  <main>
+    <div class="accent"></div>
+    <h1>First tint?<br>Book the<br>patch test.</h1>
+    <p>For brow and lash tints, the test comes before the appointment.</p>
+  </main>
+  <footer><span>@ponytrinidad</span><span>1/7</span></footer>
+</section>
+<section class="slide dark">
+  <div class="brand"><img src="../consultation-first-quote/assets/mark.svg" alt=""><img src="../consultation-first-quote/assets/word-cream.svg" alt="Pony"></div>
+  <main>
+    <div class="accent"></div>
+    <h2>Find out<br>before the day.</h2>
+    <p>A reaction on the day costs the client their look and costs you the slot.</p>
+  </main>
+  <footer><span>@ponytrinidad</span><span>2/7</span></footer>
+</section>
+<section class="slide">
+  <div class="brand"><img src="../consultation-first-quote/assets/mark.svg" alt=""><img src="../consultation-first-quote/assets/word-ink.svg" alt="Pony"></div>
+  <main>
+    <div class="accent"></div>
+    <h2>Test at least<br>48 hours ahead.</h2>
+    <p>RefectoCil and Elleebana both say so.</p><div class="notes"><p>Test again after a long break, and follow your own brand's instructions.</p></div>
+  </main>
+  <footer><span>@ponytrinidad</span><span>3/7</span></footer>
+</section>
+<section class="slide">
+  <div class="brand"><img src="../consultation-first-quote/assets/mark.svg" alt=""><img src="../consultation-first-quote/assets/word-ink.svg" alt="Pony"></div>
+  <main>
+    <div class="accent"></div>
+    <h2>Say it when<br>they book.</h2>
+    <p>“First time with tint? Pass Wednesday for a 5-minute patch test, then we're good for Saturday.”</p>
+  </main>
+  <footer><span>@ponytrinidad</span><span>4/7</span></footer>
+</section>
+<section class="slide">
+  <div class="brand"><img src="../consultation-first-quote/assets/mark.svg" alt=""><img src="../consultation-first-quote/assets/word-ink.svg" alt="Pony"></div>
+  <main>
+    <div class="accent"></div>
+    <h2>Write it<br>down.</h2>
+    <p>Note the test date and result with the client's booking.</p>
+  </main>
+  <footer><span>@ponytrinidad</span><span>5/7</span></footer>
+</section>
+<section class="slide">
+  <div class="brand"><img src="../consultation-first-quote/assets/mark.svg" alt=""><img src="../consultation-first-quote/assets/word-ink.svg" alt="Pony"></div>
+  <main>
+    <div class="accent"></div>
+    <h2>Deposit once<br>it's clear.</h2>
+    <p>Test fine? Take the deposit and hold the slot.</p>
+  </main>
+  <footer><span>@ponytrinidad</span><span>6/7</span></footer>
+</section>
+<section class="slide dark">
+  <div class="brand"><img src="../consultation-first-quote/assets/mark.svg" alt=""><img src="../consultation-first-quote/assets/word-cream.svg" alt="Pony"></div>
+  <main>
+    <div class="accent"></div>
+    <h2>Before a<br>first tint</h2>
+    <ul class="checklist"><li>Book the test.</li><li>Wait at least 48 hours.</li><li>Note the result.</li><li>Then take the deposit.</li></ul><div class="notes"><p>Save this.</p></div>
+  </main>
+  <footer><span>@ponytrinidad</span><span>7/7</span></footer>
+</section>
+</body>
+</html>

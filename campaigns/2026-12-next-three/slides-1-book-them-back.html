@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Book them back · Pony</title>
+<style>
+@font-face { font-family: Zen; src: url(../consultation-first-quote/assets/zen-kaku-gothic-new-900.woff2); font-weight: 900; }
+@font-face { font-family: Bricolage; src: url(../consultation-first-quote/assets/bricolage-grotesque-800.woff2); font-weight: 800; }
+@font-face { font-family: Golos; src: url(../consultation-first-quote/assets/golos-text-400.woff2); font-weight: 400; }
+:root { --stone: #e9ecf0; --ink: #142950; --muted: #4a5672; --yellow: #feb016; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 400 44px/1.32 Golos, sans-serif; color: var(--ink); }
+@page { size: 1080px 1350px; margin: 0; }
+.slide {
+  width: 1080px;
+  height: 1350px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 120px 120px 200px;
+  background: var(--stone);
+  break-after: page;
+  print-color-adjust: exact;
+}
+.slide:last-child { break-after: auto; }
+.dark {
+  color: var(--stone);
+  background: repeating-linear-gradient(90deg, #e9ecf018 0 1px, #e9ecf007 1px, transparent 11px, #1429503d 25px),
+              linear-gradient(180deg, #2e4c82, #1d3666 42%, var(--ink));
+}
+.brand { display: flex; align-items: end; gap: 14px; }
+.brand img:first-child { height: 59px; filter: brightness(0) saturate(100%) invert(70%) sepia(98%) saturate(1042%) hue-rotate(348deg) brightness(102%) contrast(99%); }
+.brand img:last-child { height: 43px; }
+main { flex: 1; display: flex; flex-direction: column; justify-content: center; }
+h1, h2, p, ul { margin: 0; }
+h1 { font: 900 148px/.94 Zen, sans-serif; letter-spacing: -.063em; }
+h2 { font: 800 104px/.99 Bricolage, sans-serif; letter-spacing: -.052em; }
+p { margin-top: 36px; }
+.accent { width: 105px; height: 8px; background: var(--yellow); margin-bottom: 36px; }
+.notes { border-top: 2px solid #14295042; margin-top: 54px; padding-top: 26px; }
+.notes p { margin: 0; }
+.checklist { list-style: none; padding: 0; margin-top: 46px; font-size: 41px; }
+.checklist li { border-top: 2px solid #14295042; padding: 20px 0 20px 42px; position: relative; }
+.checklist li::before { content: ""; width: 17px; height: 6px; background: var(--yellow); position: absolute; left: 0; top: 43px; }
+.keyword { color: var(--yellow); }
+footer {
+  position: absolute;
+  inset: auto 120px 78px;
+  display: flex;
+  justify-content: space-between;
+  border-top: 2px solid #14295042;
+  padding-top: 20px;
+  font-size: 32px;
+  color: var(--muted);
+}
+.dark footer { border-color: #e9ecf065; color: var(--stone); }
+</style>
+</head>
+
+<body>
+<section class="slide">
+  <div class="brand"><img src="../consultation-first-quote/assets/mark.svg" alt=""><img src="../consultation-first-quote/assets/word-ink.svg" alt="Pony"></div>
+  <main>
+    <div class="accent"></div>
+    <h1>Book them<br>back before<br>they leave</h1>
+    <p>The next visit is easiest to book while they're still in your chair.</p>
+  </main>
+  <footer><span>@ponytrinidad</span><span>1/8</span></footer>
+</section>
+<section class="slide dark">
+  <div class="brand"><img src="../consultation-first-quote/assets/mark.svg" alt=""><img src="../consultation-first-quote/assets/word-cream.svg" alt="Pony"></div>
+  <main>
+    <div class="accent"></div>
+    <h2>“I'll message<br>you” means maybe.</h2>
+    <p>Once they're out the door, the next booking waits on a WhatsApp they might never send.</p>
+  </main>
+  <footer><span>@ponytrinidad</span><span>2/8</span></footer>
+</section>
+<section class="slide">
+  <div class="brand"><img src="../consultation-first-quote/assets/mark.svg" alt=""><img src="../consultation-first-quote/assets/word-ink.svg" alt="Pony"></div>
+  <main>
+    <div class="accent"></div>
+    <h2>Know when<br>they're due.</h2>
+    <ul class="checklist"><li>Fade: 1 to 3 weeks</li><li>Gel or lash fill: 2 to 3 weeks</li><li>Facial: about 4 weeks</li><li>Braids: 6 to 8 weeks</li></ul><div class="notes"><p>Use your own numbers.</p></div>
+  </main>
+  <footer><span>@ponytrinidad</span><span>3/8</span></footer>
+</section>
+<section class="slide">
+  <div class="brand"><img src="../consultation-first-quote/assets/mark.svg" alt=""><img src="../consultation-first-quote/assets/word-ink.svg" alt="Pony"></div>
+  <main>
+    <div class="accent"></div>
+    <h2>Recommend,<br>don't just ask.</h2>
+    <p>“Your fill's due around the 19th. I have Saturday at 10 or 11. Which one?”</p>
+  </main>
+  <footer><span>@ponytrinidad</span><span>4/8</span></footer>
+</section>
+<section class="slide">
+  <div class="brand"><img src="../consultation-first-quote/assets/mark.svg" alt=""><img src="../consultation-first-quote/assets/word-ink.svg" alt="Pony"></div>
+  <main>
+    <div class="accent"></div>
+    <h2>Give two<br>times.</h2>
+    <p>Two real slots get a yes.</p><div class="notes"><p>“When you want to come back?” gets “I'll let you know.”</p></div>
+  </main>
+  <footer><span>@ponytrinidad</span><span>5/8</span></footer>
+</section>
+<section class="slide">
+  <div class="brand"><img src="../consultation-first-quote/assets/mark.svg" alt=""><img src="../consultation-first-quote/assets/word-ink.svg" alt="Pony"></div>
+  <main>
+    <div class="accent"></div>
+    <h2>Same deposit<br>rule.</h2>
+    <p>Long or expensive service? Take the deposit now.</p><div class="notes"><p>The slot's held once it lands.</p></div>
+  </main>
+  <footer><span>@ponytrinidad</span><span>6/8</span></footer>
+</section>
+<section class="slide">
+  <div class="brand"><img src="../consultation-first-quote/assets/mark.svg" alt=""><img src="../consultation-first-quote/assets/word-ink.svg" alt="Pony"></div>
+  <main>
+    <div class="accent"></div>
+    <h2>Book them back</h2>
+    <ul class="checklist"><li>Know when they're due.</li><li>Recommend a date.</li><li>Offer two times.</li><li>Same deposit rule.</li></ul>
+  </main>
+  <footer><span>@ponytrinidad</span><span>7/8</span></footer>
+</section>
+<section class="slide dark">
+  <div class="brand"><img src="../consultation-first-quote/assets/mark.svg" alt=""><img src="../consultation-first-quote/assets/word-cream.svg" alt="Pony"></div>
+  <main>
+    <div class="accent"></div>
+    <h2>Save this for<br>your next client.</h2>
+    <p>Pony sends the reminders.</p>
+  </main>
+  <footer><span>@ponytrinidad</span><span>8/8</span></footer>
+</section>
+</body>
+</html>
