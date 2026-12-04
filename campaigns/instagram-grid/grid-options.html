@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pony Instagram grid options</title>
+<style>
+@font-face { font-family: Zen; src: url(../consultation-first-quote/assets/zen-kaku-gothic-new-900.woff2); font-weight: 900; }
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--foreground, #142950); font: 15px/1.5 var(--font-sans, system-ui); }
+.option { display: grid; grid-template-columns: minmax(0,360px) minmax(0,1fr); gap: 26px; align-items: center; padding: 18px 0; }
+.option + .option { border-top: 1px solid var(--border, #c9d0db); }
+h2 { margin: 0; font-size: 27px; line-height: 1.12; letter-spacing: -.035em; }
+p { margin: .7em 0; }
+.note { font-size: 13px; color: var(--muted-foreground, #51607a); }
+.recommended { font-size: 12px; font-weight: 700; }
+.grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 3px; }
+.tile { position: relative; isolation: isolate; container-type: inline-size; aspect-ratio: 3/4; overflow: hidden; display: flex; align-items: center; background: #e9ecf0; color: #142950; }
+.tile b { z-index: 1; display: block; padding: 0 10%; font: 900 clamp(10px, 16cqi, 20px)/.94 Zen, system-ui, sans-serif; letter-spacing: -.047em; }
+.tile small { position: absolute; inset: auto 10% 8%; z-index: 1; font-size: clamp(6px, 7.7cqi, 9px); font-weight: 700; line-height: 1; }
+.pin { position: absolute; inset: 7% 9% auto auto; z-index: 2; font-size: 7px; font-weight: 800; letter-spacing: .08em; }
+.field .tile b::before { content: ""; display: block; inline-size: 22%; block-size: 3px; margin-bottom: 8%; background: #feb016; }
+.field .ink, .product .ink { color: #fff; background: repeating-linear-gradient(90deg,#ffffff10 0 1px,transparent 1px 8px), linear-gradient(#2b497a,#142950); }
+.field .yellow { background: #feb016; }
+.field .yellow b::before { background: #142950; }
+.tile > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.photo .tile { align-items: end; color: #fff; background: #142950; }
+.photo .tile b { padding-bottom: 15%; font-size: clamp(10px, 16cqi, 20px); text-shadow: 0 1px 6px #0007; }
+.photo .tile:has(img)::after { position: absolute; inset: 0; content: ""; background: linear-gradient(180deg,#0005,transparent 23%,#101a2c16 39%,#101a2cf5 100%); }
+.photo .stone { color: #142950; background: #e9ecf0; }
+.photo .stone b { text-shadow: none; }
+.product .tile { display: block; }
+.product .tile b { position: absolute; inset: 12% 0 auto; }
+.product .tile:not(:has(img)) b { inset: auto 0 22%; }
+.product .tile > img { top: 43%; left: 27%; width: 55%; height: auto; border: 2px solid #142950; border-radius: 8px 8px 0 0; box-shadow: 0 4px 14px #14295066; }
+.product .pin { inset: auto 9% 7% auto; }
+.product .green { background: #c6ded6; }
+.product .gold { background: #f4dfb9; }
+@media (max-width: 560px) { .option { grid-template-columns: 1fr; gap: 10px; } .grid { width: 100%; max-width: 360px; } }
+</style>
+</head>
+<body>
+<main>
+<section class="option">
+  <div>
+    <div class="recommended">Recommended</div>
+    <h2>01. The Chairside Guide</h2>
+    <p>Booking advice for independent beauty pros and studios across Trinidad and Tobago.</p>
+    <p class="note">Pin a Pony introduction, deposit wording and a rebooking lesson. Give colour, nails, lashes, brows, barbering and skincare their own examples.</p>
+  </div>
+  <div class="grid field" aria-label="The Chairside Guide, proposed nine-tile grid">
+    <div class="tile ink"><span class="pin">PIN</span><b>Pony for beauty pros</b><small>Product demo</small></div>
+    <div class="tile"><span class="pin">PIN</span><b>Ask for a deposit</b><small>Booking policy</small></div>
+    <div class="tile ink"><span class="pin">PIN</span><b>Book them back</b><small>Rebooking</small></div>
+    <div class="tile"><b>Price the add-ons</b><small>Nail art</small></div>
+    <div class="tile yellow"><b>Before you mix</b><small>Hair colour</small></div>
+    <div class="tile"><b>Book the refill</b><small>Lash appointments</small></div>
+    <div class="tile ink"><b>Fill a late opening</b><small>Barbering</small></div>
+    <div class="tile"><b>First brow tint?</b><small>Consultation</small></div>
+    <div class="tile"><b>Plan the next facial</b><small>Skincare</small></div>
+  </div>
+</section>
+<section class="option">
+  <div>
+    <h2>02. At the Chair</h2>
+    <p>The workbench, treatment room and barber chair all get time on the grid.</p>
+    <p class="note">Build short Reels around one task at a time. Use consented footage from T&amp;T beauty pros. The mockup uses stock photography from Pony's asset library.</p>
+  </div>
+  <div class="grid photo" aria-label="At the Chair, proposed nine-tile grid">
+    <div class="tile"><img src="assets/braid-hands.webp" alt=""><span class="pin">PIN</span><b>Meet the trades</b></div>
+    <div class="tile"><img src="assets/phone-hands.webp" alt=""><span class="pin">PIN</span><b>Meet Pony</b></div>
+    <div class="tile stone"><span class="pin">PIN</span><b>Hold the slot</b></div>
+    <div class="tile"><img src="assets/braid-close.webp" alt=""><b>A six-hour install</b></div>
+    <div class="tile"><img src="assets/lash-brush.webp" alt=""><b>Leave time for makeup</b></div>
+    <div class="tile stone"><b>Book the lash refill</b></div>
+    <div class="tile"><img src="assets/spa-facial.webp" alt=""><b>Plan the next facial</b></div>
+    <div class="tile"><img src="assets/nails-gel.webp" alt=""><b>Price the nail art</b></div>
+    <div class="tile"><img src="assets/barber-ato.webp" alt=""><b>Fill a late opening</b></div>
+  </div>
+</section>
+<section class="option">
+  <div>
+    <h2>03. Pony in Practice</h2>
+    <p>Booking and deposit demos for different trades, with one task per cover.</p>
+    <p class="note">Use real Pony demo workspaces for each trade. Make the planned quote pilot easy to spot as a lesson tile.</p>
+  </div>
+  <div class="grid product" aria-label="Pony in Practice, proposed nine-tile grid">
+    <div class="tile"><span class="pin">PIN</span><b>Pick a time</b><img src="assets/client.webp" alt="Pony demo booking page"></div>
+    <div class="tile ink"><span class="pin">PIN</span><b>Check the deposit</b><img src="assets/ink.webp" alt="Pony demo owner app"></div>
+    <div class="tile gold"><span class="pin">PIN</span><b>Start with Pony</b></div>
+    <div class="tile green"><b>Spa appointments</b><img src="assets/sea.webp" alt="Pony demo owner app"></div>
+    <div class="tile"><b>Before you mix</b></div>
+    <div class="tile gold"><b>Nail bookings</b><img src="assets/blush.webp" alt="Pony demo owner app"></div>
+    <div class="tile"><b>Barber bookings</b><img src="assets/brass.webp" alt="Pony demo owner app"></div>
+    <div class="tile ink"><b>Hold the slot</b><img src="assets/stone.webp" alt="Pony demo owner app"></div>
+    <div class="tile green"><b>Hold a brow slot</b></div>
+  </div>
+</section>
+</main>
+</body>
+</html>
